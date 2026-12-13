@@ -1,0 +1,32 @@
+/* Lantern Tide page shell: the lagoon fills the window, letterboxed. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #0a1626;
+  overflow: hidden;
+  font-family: "Segoe UI", Verdana, Geneva, sans-serif;
+}
+#stage {
+  height: 100%;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(120% 90% at 50% 30%, #1c2f4d 0%, #0a1626 70%);
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  cursor: crosshair;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  position: absolute;
+  color: #cfe3e2;
+  font-size: 15px;
+  pointer-events: none;
+}
